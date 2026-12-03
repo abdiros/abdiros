@@ -26,8 +26,9 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=<abdiros>&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR_GITHUB_USERNAME>&layout=compact&theme=radical" alt="Top Languages" />
+  ![](https://github-readme-stats.shion.dev/api?username=abdiros&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=abdiros&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdiros&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 </p>
 
 ---
