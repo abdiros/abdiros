@@ -1,4 +1,4 @@
-# Hi there, I'm AbderrazzaQ👋
+# Hi there, I'm Abdo👋
 
 ### 👨‍💻 Web Developer
 A passionate web developer who enjoys building fast, responsive, and modern web applications. Always learning, improving, and turning ideas into clean code.
